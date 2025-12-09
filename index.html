@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://lucide.dev/icon/shield-check?size=32&color=d4af37" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AceGuard | 프리미엄 의전·경호 서비스</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Noto Sans KR"', 'sans-serif'],
+              serif: ['"Playfair Display"', 'serif'],
+            },
+            colors: {
+              navy: {
+                800: '#1e293b',
+                900: '#030617',
+                950: '#020617',
+              },
+              gold: {
+                400: '#F3D266', // Light Metallic Gold
+                500: '#D4AF37', // Classic Metallic Gold
+                600: '#B89225', // Deep Metallic Gold
+              }
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+              'fade-in': 'fadeIn 1s ease-out forwards',
+              'shimmer-border': 'shimmerBorder 2s infinite alternate',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              shimmerBorder: {
+                '0%': { borderColor: 'rgba(212, 175, 55, 0.3)', boxShadow: '0 0 5px rgba(212, 175, 55, 0.1)' },
+                '100%': { borderColor: 'rgba(212, 175, 55, 0.8)', boxShadow: '0 0 15px rgba(212, 175, 55, 0.4)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .gold-gradient {
+        background: linear-gradient(135deg, #F3D266 0%, #D4AF37 50%, #B89225 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-size: 200% auto;
+        animation: shine 3s linear infinite;
+      }
+      .bg-gold-gradient {
+        background: linear-gradient(135deg, #F3D266 0%, #D4AF37 50%, #B89225 100%);
+      }
+      @keyframes shine {
+        to {
+          background-position: 200% center;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-navy-950 text-white antialiased selection:bg-gold-500 selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
